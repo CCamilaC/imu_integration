@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing imu_bno055.egg-info/PKG-INFO
+writing dependency_links to imu_bno055.egg-info/dependency_links.txt
+writing requirements to imu_bno055.egg-info/requires.txt
+writing top-level names to imu_bno055.egg-info/top_level.txt
+reading manifest file 'imu_bno055.egg-info/SOURCES.txt'
+writing manifest file 'imu_bno055.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu-bno055.egg-link (link to .)
+
+Installed /home/camila/imu_ws/build/imu_bno055
+running symlink_data
+symbolically linking /home/camila/imu_ws/build/imu_bno055/resource/imu_bno055 -> /home/camila/imu_ws/install/imu_bno055/share/ament_index/resource_index/packages
+symbolically linking /home/camila/imu_ws/build/imu_bno055/package.xml -> /home/camila/imu_ws/install/imu_bno055/share/imu_bno055

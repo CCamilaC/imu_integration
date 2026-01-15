@@ -1,0 +1,2 @@
+[console_scripts]
+position_imu_publisher = imu_bno055.position_imu_publisher:main

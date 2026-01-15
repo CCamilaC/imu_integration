@@ -1,0 +1,17 @@
+[1.690s] Invoking command in '/home/camila/imu_ws/build/imu_bno055': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/camila/imu_ws/build/imu_bno055/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/camila/imu_ws/build/imu_bno055/build --no-deps symlink_data --force
+[2.367s] running develop
+[2.802s] running egg_info
+[2.846s] writing imu_bno055.egg-info/PKG-INFO
+[2.846s] writing dependency_links to imu_bno055.egg-info/dependency_links.txt
+[2.847s] writing requirements to imu_bno055.egg-info/requires.txt
+[2.847s] writing top-level names to imu_bno055.egg-info/top_level.txt
+[2.933s] reading manifest file 'imu_bno055.egg-info/SOURCES.txt'
+[2.934s] writing manifest file 'imu_bno055.egg-info/SOURCES.txt'
+[2.979s] running build_ext
+[2.979s] Creating /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu-bno055.egg-link (link to .)
+[2.980s] 
+[2.980s] Installed /home/camila/imu_ws/build/imu_bno055
+[2.981s] running symlink_data
+[2.981s] symbolically linking /home/camila/imu_ws/build/imu_bno055/resource/imu_bno055 -> /home/camila/imu_ws/install/imu_bno055/share/ament_index/resource_index/packages
+[2.981s] symbolically linking /home/camila/imu_ws/build/imu_bno055/package.xml -> /home/camila/imu_ws/install/imu_bno055/share/imu_bno055
+[3.037s] Invoked command in '/home/camila/imu_ws/build/imu_bno055' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/camila/imu_ws/build/imu_bno055/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/camila/imu_ws/build/imu_bno055/build --no-deps symlink_data --force

@@ -1,0 +1,17 @@
+[1.038s] Invoking command in '/home/camila/imu_ws/build/imu_bno055': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/camila/imu_ws/build/imu_bno055/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/camila/imu_ws/build/imu_bno055/build --no-deps symlink_data
+[1.396s] running develop
+[1.634s] running egg_info
+[1.656s] writing imu_bno055.egg-info/PKG-INFO
+[1.656s] writing dependency_links to imu_bno055.egg-info/dependency_links.txt
+[1.656s] writing entry points to imu_bno055.egg-info/entry_points.txt
+[1.656s] writing requirements to imu_bno055.egg-info/requires.txt
+[1.656s] writing top-level names to imu_bno055.egg-info/top_level.txt
+[1.700s] reading manifest file 'imu_bno055.egg-info/SOURCES.txt'
+[1.701s] writing manifest file 'imu_bno055.egg-info/SOURCES.txt'
+[1.724s] running build_ext
+[1.724s] Creating /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu-bno055.egg-link (link to .)
+[1.724s] Installing position_imu_publisher script to /home/camila/imu_ws/install/imu_bno055/lib/imu_bno055
+[1.725s] 
+[1.725s] Installed /home/camila/imu_ws/build/imu_bno055
+[1.725s] running symlink_data
+[1.760s] Invoked command in '/home/camila/imu_ws/build/imu_bno055' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/camila/imu_ws/build/imu_bno055/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/camila/imu_ws/build/imu_bno055/build --no-deps symlink_data

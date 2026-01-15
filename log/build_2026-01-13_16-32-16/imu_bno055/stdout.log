@@ -1,0 +1,33 @@
+running egg_info
+creating ../build/imu_bno055/imu_bno055.egg-info
+writing ../build/imu_bno055/imu_bno055.egg-info/PKG-INFO
+writing dependency_links to ../build/imu_bno055/imu_bno055.egg-info/dependency_links.txt
+writing requirements to ../build/imu_bno055/imu_bno055.egg-info/requires.txt
+writing top-level names to ../build/imu_bno055/imu_bno055.egg-info/top_level.txt
+writing manifest file '../build/imu_bno055/imu_bno055.egg-info/SOURCES.txt'
+reading manifest file '../build/imu_bno055/imu_bno055.egg-info/SOURCES.txt'
+writing manifest file '../build/imu_bno055/imu_bno055.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/camila/imu_ws/build/imu_bno055/build
+creating /home/camila/imu_ws/build/imu_bno055/build/lib
+creating /home/camila/imu_ws/build/imu_bno055/build/lib/imu_bno055
+copying imu_bno055/position_imu_publisher.py -> /home/camila/imu_ws/build/imu_bno055/build/lib/imu_bno055
+copying imu_bno055/__init__.py -> /home/camila/imu_ws/build/imu_bno055/build/lib/imu_bno055
+running install
+running install_lib
+creating /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu_bno055
+copying /home/camila/imu_ws/build/imu_bno055/build/lib/imu_bno055/position_imu_publisher.py -> /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu_bno055
+copying /home/camila/imu_ws/build/imu_bno055/build/lib/imu_bno055/__init__.py -> /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu_bno055
+byte-compiling /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu_bno055/position_imu_publisher.py to position_imu_publisher.cpython-312.pyc
+byte-compiling /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu_bno055/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/camila/imu_ws/install/imu_bno055/share/ament_index
+creating /home/camila/imu_ws/install/imu_bno055/share/ament_index/resource_index
+creating /home/camila/imu_ws/install/imu_bno055/share/ament_index/resource_index/packages
+copying resource/imu_bno055 -> /home/camila/imu_ws/install/imu_bno055/share/ament_index/resource_index/packages
+copying package.xml -> /home/camila/imu_ws/install/imu_bno055/share/imu_bno055
+running install_egg_info
+Copying ../build/imu_bno055/imu_bno055.egg-info to /home/camila/imu_ws/install/imu_bno055/lib/python3.12/site-packages/imu_bno055-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/camila/imu_ws/build/imu_bno055/install.log'
